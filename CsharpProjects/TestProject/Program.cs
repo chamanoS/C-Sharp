@@ -20,5 +20,9 @@ class Program
         Console.WriteLine("Grade");
         Console.Write("Sophia\t");
         Console.WriteLine($"\t{sophia}\tA");
+
+        Random dice = new Random();
+        int roll = dice.Next(1, 7);
+        Console.WriteLine(roll);
     }
 }
